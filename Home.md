@@ -6,3 +6,4 @@ Add a link to your class project page below:
 3. [Kevin Saavedra](https://saashimi.github.io/workshop_bikecounts/)
 4. [Jim Cser](https://jimcser.github.io/psu_proj/)
 5. [Bill Stein](https://billstein-metro.github.io/psu-class/)
+6. [Kristie Gladhill](https://kgladhill.github.io/datascience2018/)
